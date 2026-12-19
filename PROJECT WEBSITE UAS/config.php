@@ -2,10 +2,10 @@
 class Database
 {
     private $db ="";
-    private $servername = "localhost";
-    private $username = "root";
-    private $password = "";
-    private $dbname = "arum_jeram";
+    private $servername = "sql200.infinityfree.com";
+    private $username = "if0_43728646";
+    private $password = "WggJM8IKY8GKn8N";
+    private $dbname = "if0_43728646_arum_jeram";
     private $port = "3306";
 
     public function __construct()
